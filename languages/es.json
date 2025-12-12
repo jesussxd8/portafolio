@@ -1,0 +1,106 @@
+{
+  "menu": {
+    "item2": "Sobre mí",
+    "item3": "Habilidades",
+    "item4": "Formación",
+    "item5": "Proyectos",
+    "item6": "Contacto"
+  },
+  "home": {
+    "home_text-1": "Hola! Soy",
+    "home_text-3": "Técnico Informático | Sistemas, Redes y Servidores",
+    "parrafo-info": "Apasionado por la informática, con experiencia en administración de sistemas, redes, servidores y resolución de incidencias. Profesional, resolutivo y en constante crecimiento.",
+    "cv_button": "Descargar CV",
+    "contact_button": "Contacto"
+  },
+  "sobre-mi": {
+    "title": "Sobre mí",
+    "texto_sobreMi": "Soy un técnico informático con experiencia en administración de sistemas, instalación de redes, configuración de equipos, servidores y resolución de incidencias. Me destaco por mi profesionalidad, iniciativa y capacidad de trabajo en equipo."
+  },
+  "habilidades": {
+    "title": "Habilidades",
+    "lista": [
+      "Administración de redes y servidores",
+      "Configuración de equipos informáticos",
+      "Resolución de incidencias",
+      "Montaje y reparación de ordenadores",
+      "Conocimientos medios de programación",
+      "Profesionalidad e iniciativa",
+      "Trabajo colaborativo",
+      "Productividad y responsabilidad"
+    ]
+  },
+  "formacion": {
+    "title": "Formación",
+    "formacion1": "CFGS Administración de Sistemas Informáticos en Red",
+    "tiempo-formacion1": "2024 - En curso",
+    "formacion2": "CFGM Sistemas Microinformáticos y Redes",
+    "tiempo-formacion2": "2021 - 2023",
+    "formacion3": "Educación Secundaria Obligatoria",
+    "tiempo-formacion3": "2021"
+  },
+  "proyectos": {
+    "title": "Proyectos",
+    "title-proyecto1": "Juego del Ahorcado",
+    "info-proyecto1": "Un juego donde el usuario debe adivinar la palabra secreta con un cierto número de oportunidades. La palabra se escoge de forma aleatoria por el programa y el usuario perderá en el momento en que la horca se complete.",
+    "title-proyecto2": "Portafolio",
+    "info-proyecto2": "Mi portafolio web personal, donde se encuentran algunos de mis proyectos más destacados, mis habilidades técnicas y un poco sobre mi formación.",
+    "title-proyecto3": "Encriptador de Texto",
+    "info-proyecto3": "Un ecriptador donde el usuario puede escribir un texto y el encriptador lo codifica con llaves ya programadas. El encriptador también permite desencriptar el texto."
+  },
+  "contacto": {
+    "title": "Contacto",
+    "text": "Completa el siguiente formulario y me pondré en contacto contigo lo antes posible.",
+    "btn-enviar": "Enviar"
+  },
+  "vida_laboral": {
+    "title": "Vida laboral",
+    "exp": [
+      {
+        "puesto": "Prácticas en EmpireSystems (Técnico Informático)",
+        "fecha": "Junio 2025",
+        "tareas": [
+          "Desarrollo de CRM",
+          "Migraciones de Web",
+          "Manejo de servidores"
+        ]
+      },
+      {
+        "puesto": "Técnico de sistemas e instalador de pequeñas infraestructuras de red",
+        "fecha": "Junio - Agosto 2024",
+        "tareas": [
+          "Configuración e instalación de equipos",
+          "Resolución de incidencias",
+          "Gestión de servidores"
+        ]
+      },
+      {
+        "puesto": "Técnico de sistemas",
+        "fecha": "Noviembre - Diciembre 2023",
+        "tareas": [
+          "Configuración de portátiles en dominio",
+          "Administración de dispositivos"
+        ]
+      },
+      {
+        "puesto": "Técnico de sistemas – Grupo Newport",
+        "fecha": "Marzo - Junio 2023",
+        "tareas": [
+          "Administración de servidores",
+          "Instalación de red",
+          "Configuración de dispositivos",
+          "Gestión de correos electrónicos"
+        ]
+      },
+      {
+        "puesto": "Asistente en taller de informática",
+        "fecha": "Junio - Agosto 2021",
+        "tareas": [
+          "Montaje y reparación de ordenadores",
+          "Diagnóstico de equipos",
+          "Asesoramiento de productos"
+        ]
+      }
+    ]
+  }
+}

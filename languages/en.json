@@ -1,0 +1,106 @@
+{
+  "menu": {
+    "item2": "About me",
+    "item3": "Skills",
+    "item4": "Training",
+    "item5": "Projects",
+    "item6": "Contact"
+  },
+  "home": {
+    "home_text-1": "Hi! I'm",
+    "home_text-3": "IT Technician | Systems, Networks and Servers",
+    "parrafo-info": "Passionate about IT, with experience in system administration, networks, servers and troubleshooting. Professional, proactive and continuously improving.",
+    "cv_button": "Download CV",
+    "contact_button": "Contact"
+  },
+  "sobre-mi": {
+    "title": "About me",
+    "texto_sobreMi": "I am an IT technician with experience in system administration, network installation, device configuration and incident resolution. I stand out for my professionalism, initiative and teamwork."
+  },
+  "habilidades": {
+    "title": "Skills",
+    "lista": [
+      "Network and server administration",
+      "Computer equipment configuration",
+      "Troubleshooting",
+      "Computer assembly and repair",
+      "Intermediate programming knowledge",
+      "Professionalism and initiative",
+      "Teamwork",
+      "Productivity and responsibility"
+    ]
+  },
+  "formacion": {
+    "title": "Education",
+    "formacion1": "Higher Technician in Networked Computer Systems Administration",
+    "tiempo-formacion1": "2024 - Present",
+    "formacion2": "Medium Degree in Microcomputer Systems and Networks",
+    "tiempo-formacion2": "2021 - 2023",
+    "formacion3": "Compulsory Secondary Education",
+    "tiempo-formacion3": "2021"
+  },
+  "proyectos": {
+    "title": "Projects",
+    "title-proyecto1": "Hangman Game",
+    "info-proyecto1": "A game where the user must guess the secret word with a certain number of chances. The word is chosen randomly by the program and the user will lose the moment the gallows is completed.",
+    "title-proyecto2": "Portfolio",
+    "info-proyecto2": "My personal web portfolio, where you can find some of my most outstanding projects, my technical skills and a bit about my background.",
+    "title-proyecto3": "Text Encryptor",
+    "info-proyecto3": "An encryptor where the user can type a text and the encryptor encrypts it with pre-programmed keys. The encryptor can also decrypt the text."
+  },
+  "contacto": {
+    "title": "Contact",
+    "text": "Complete the form below and I will contact you as soon as possible.",
+    "btn-enviar": "Send"
+  },
+  "vida_laboral": {
+    "title": "Work History",
+    "exp": [
+      {
+        "puesto": "Internship at EmpireSystems (IT Technician)",
+        "fecha": "June 2025",
+        "tareas": [
+          "CRM development",
+          "Website migrations",
+          "Server management"
+        ]
+      },
+      {
+        "puesto": "Systems Technician and Small Network Infrastructure Installer",
+        "fecha": "June - August 2024",
+        "tareas": [
+          "Equipment setup and installation",
+          "Incident resolution",
+          "Server management"
+        ]
+      },
+      {
+        "puesto": "Systems Technician",
+        "fecha": "November - December 2023",
+        "tareas": [
+          "Domain laptop configuration",
+          "Device administration"
+        ]
+      },
+      {
+        "puesto": "Systems Technician – Grupo Newport",
+        "fecha": "March - June 2023",
+        "tareas": [
+          "Server administration",
+          "Network installation",
+          "Device configuration",
+          "Email configuration"
+        ]
+      },
+      {
+        "puesto": "IT Workshop Assistant",
+        "fecha": "June - August 2021",
+        "tareas": [
+          "Computer assembly and repair",
+          "Equipment diagnostics",
+          "Product consulting"
+        ]
+      }
+    ]
+  }
+}
